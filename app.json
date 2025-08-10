@@ -1,0 +1,34 @@
+
+{
+  "expo": {
+    "name": "CoachSportifMVP",
+    "slug": "coach-sportif-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "plugins": ["expo-camera"],
+    "ios": {
+      "infoPlist": {
+        "NSCameraUsageDescription": "Cette application utilise la caméra pour analyser votre posture pendant les exercices.",
+        "NSMicrophoneUsageDescription": "Cette application utilise le micro pour les commandes vocales et le feedback audio."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "extra": {
+      "elevenLabsApiKey": "sk_03177b82e10700ae27ec50904416ab72cad58538ee13449f",
+      "elevenLabsVoiceId": "EXAVITQu4vr4xnSDxMaL",
+      "elevenLabsStrategy": "errors",
+      "elevenLabsMinIntervalMs": 15000,
+  "elevenLabsDailyLimit": 15,
+  "aiProvider": "gemini",
+      "geminiApiKey": "AIzaSyCu6L1YICmeZWjOlZneUvCC8aA4sTkw-Eo",
+      "geminiModel": "gemini-1.5-flash"
+  ,
+  "exerciseDbApiKey": "11becdfc51mshc6b80bacb0820a3p1d8b92jsn608202972062",
+  "exerciseDbBaseUrl": "https://exercisedb.p.rapidapi.com",
+  "proxyBaseUrl": "http://localhost:8787"
+    }
+  }  
+}
